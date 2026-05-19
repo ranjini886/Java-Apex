@@ -1,0 +1,16 @@
+image: maven:3.8.8-eclipse-temurin-8
+
+stages:
+  - build
+
+build_springbootexample:
+  stage: build
+  script:
+    - cd springbootexample
+    - mvn -DskipTests clean package
+
+build_springbootrestapiexample:
+  stage: build
+  script:
+    - cd springbootrestapiexample
+    - mvn -DskipTests clean package
