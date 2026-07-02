@@ -1,0 +1,3199 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\playwright.config.ts",
+    "rootDir": "C:/Users/ST-Sivaranjini/Downloads/java_convertion 4/frontend/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/ST-Sivaranjini/Downloads/java_convertion 4/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/ST-Sivaranjini/Downloads/java_convertion 4/frontend/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run dev",
+      "url": "http://localhost:5173",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "analysis-results.spec.ts",
+      "file": "analysis-results.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Analysis Results — Functional Tests",
+          "file": "analysis-results.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Analysis completes with success banner",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5055,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:14:52.960Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--fd0b5-mpletes-with-success-banner-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--fd0b5-mpletes-with-success-banner-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--fd0b5-mpletes-with-success-banner-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-6fdf93d30ed28e8e8b43",
+              "file": "analysis-results.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "2) Detected Java version is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:14:59.459Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--7f484-d-Java-version-is-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--7f484-d-Java-version-is-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--7f484-d-Java-version-is-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-122d0369ca1991f93eb0",
+              "file": "analysis-results.spec.ts",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "3) Build tool (Maven) is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4484,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:04.832Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c22a-ild-tool-Maven-is-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c22a-ild-tool-Maven-is-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c22a-ild-tool-Maven-is-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-26d3b325dd8ae9950566",
+              "file": "analysis-results.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "4) Dependencies are displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4389,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:09.654Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--27cfd--Dependencies-are-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--27cfd--Dependencies-are-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--27cfd--Dependencies-are-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-250c03124bea42a22813",
+              "file": "analysis-results.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "5) Deprecated APIs are displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4583,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:14.383Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--ff8a9-precated-APIs-are-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--ff8a9-precated-APIs-are-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--ff8a9-precated-APIs-are-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-775bf58a1ff6b59b6fce",
+              "file": "analysis-results.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "6) AI Migration recommendations are displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4601,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:19.301Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--3a357-commendations-are-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--3a357-commendations-are-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--3a357-commendations-are-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-bfb47fd2fd44f639ff24",
+              "file": "analysis-results.spec.ts",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "7) Proceed to Migration button is visible for upgradable projects",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4558,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:24.397Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c423-ble-for-upgradable-projects-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c423-ble-for-upgradable-projects-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\analysis-results-Analysis--1c423-ble-for-upgradable-projects-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cfd73ed009d38d64881f-984ce9cda48dfc535be3",
+              "file": "analysis-results.spec.ts",
+              "line": 62,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "migrated-ui-validation.spec.ts",
+      "file": "migrated-ui-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "UI Component Validation — Functional Tests",
+          "file": "migrated-ui-validation.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Dashboard loads with stats and charts",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4188,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:29.309Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--f3ea6-loads-with-stats-and-charts-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--f3ea6-loads-with-stats-and-charts-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--f3ea6-loads-with-stats-and-charts-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "584c91f39449b11c8416-b0cfc8e06d526765f476",
+              "file": "migrated-ui-validation.spec.ts",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "2) Sidebar navigation works for all tabs",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9693,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:33.863Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--fa0c9-vigation-works-for-all-tabs-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--fa0c9-vigation-works-for-all-tabs-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--fa0c9-vigation-works-for-all-tabs-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "584c91f39449b11c8416-e1d5df26d544d5c542eb",
+              "file": "migrated-ui-validation.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "6) No JavaScript console errors during navigation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9997,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:44.560Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--84621-le-errors-during-navigation-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--84621-le-errors-during-navigation-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migrated-ui-validation-UI--84621-le-errors-during-navigation-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "584c91f39449b11c8416-6b99bb66a8f640b66f12",
+              "file": "migrated-ui-validation.spec.ts",
+              "line": 35,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "migration-execution.spec.ts",
+      "file": "migration-execution.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Migration Execution — Functional Tests",
+          "file": "migration-execution.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Target project URL is pre-filled from analysis",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3896,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:55.378Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-c48bf-is-pre-filled-from-analysis-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-c48bf-is-pre-filled-from-analysis-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-c48bf-is-pre-filled-from-analysis-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-54a0746a8ebfa3c7ba4f",
+              "file": "migration-execution.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "2) Target Java version radio buttons are visible and clickable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4149,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:15:59.612Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-24367-s-are-visible-and-clickable-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-24367-s-are-visible-and-clickable-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-24367-s-are-visible-and-clickable-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-84c57deeffb54cf2c018",
+              "file": "migration-execution.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "3) Default target version is Java 21",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3855,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:04.134Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-00f42-t-target-version-is-Java-21-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-00f42-t-target-version-is-Java-21-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-00f42-t-target-version-is-Java-21-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-4a90721ad1ebc58a25ed",
+              "file": "migration-execution.spec.ts",
+              "line": 40,
+              "column": 3
+            },
+            {
+              "title": "4) Run Migration button is enabled when repo URL exists",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:08.308Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-dc3a1-nabled-when-repo-URL-exists-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-dc3a1-nabled-when-repo-URL-exists-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-dc3a1-nabled-when-repo-URL-exists-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-966331b07085fd112b31",
+              "file": "migration-execution.spec.ts",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "5) Run Migration button disabled without repo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6101,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:12.389Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-90b5c-utton-disabled-without-repo-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-90b5c-utton-disabled-without-repo-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-90b5c-utton-disabled-without-repo-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-05bcaaed1e4e8baa3d71",
+              "file": "migration-execution.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "6) Clicking Run Migration starts processing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4114,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:18.996Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-eac9d-Migration-starts-processing-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-eac9d-Migration-starts-processing-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-eac9d-Migration-starts-processing-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-91d3d492258b45424370",
+              "file": "migration-execution.spec.ts",
+              "line": 59,
+              "column": 3
+            },
+            {
+              "title": "7) Progress indicator appears during migration",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4120,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:23.460Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-f8325-or-appears-during-migration-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-f8325-or-appears-during-migration-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-f8325-or-appears-during-migration-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-8131b788a472ff86b6d9",
+              "file": "migration-execution.spec.ts",
+              "line": 65,
+              "column": 3
+            },
+            {
+              "title": "8) Migration completes with success banner",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11338,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:28.007Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-bb8ce-mpletes-with-success-banner-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-bb8ce-mpletes-with-success-banner-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-execution-Migrat-bb8ce-mpletes-with-success-banner-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "960de74cfb08458bf9c1-c07f23d54e02e62e69ee",
+              "file": "migration-execution.spec.ts",
+              "line": 71,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "migration-report.spec.ts",
+      "file": "migration-report.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Migration Report — Functional Tests",
+          "file": "migration-report.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Report page loads with header",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3990,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:40.047Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-f0a6e-port-page-loads-with-header-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-f0a6e-port-page-loads-with-header-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-f0a6e-port-page-loads-with-header-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4bfbdd0c5f3e4d2b96ec-787525d2fff46b87344c",
+              "file": "migration-report.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "2) Metadata table is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3847,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:44.329Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-17ad7-Metadata-table-is-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-17ad7-Metadata-table-is-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-17ad7-Metadata-table-is-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4bfbdd0c5f3e4d2b96ec-449cc576a99870f699e5",
+              "file": "migration-report.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "3) Modified files are listed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3919,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:48.507Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-b23e3-3-Modified-files-are-listed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-b23e3-3-Modified-files-are-listed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-b23e3-3-Modified-files-are-listed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4bfbdd0c5f3e4d2b96ec-6d7be41421ea3fbcf7a4",
+              "file": "migration-report.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "4) Refactoring logs are displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3935,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:52.719Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-64d70-actoring-logs-are-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-64d70-actoring-logs-are-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-64d70-actoring-logs-are-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4bfbdd0c5f3e4d2b96ec-ddc9d700ad61034fabd9",
+              "file": "migration-report.spec.ts",
+              "line": 39,
+              "column": 3
+            },
+            {
+              "title": "5) Download PDF button exists with correct URL",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3861,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:16:56.924Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-bffba-ton-exists-with-correct-URL-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-bffba-ton-exists-with-correct-URL-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-report-Migration-bffba-ton-exists-with-correct-URL-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4bfbdd0c5f3e4d2b96ec-68eb421e23c9a793e240",
+              "file": "migration-report.spec.ts",
+              "line": 43,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "migration-success.spec.ts",
+      "file": "migration-success.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Migration Success — Functional Tests",
+          "file": "migration-success.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Build status shows \"Build Success\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11731,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:17:01.071Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-e0df4-status-shows-Build-Success--chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-e0df4-status-shows-Build-Success--chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-e0df4-status-shows-Build-Success--chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-f2d534f8e8b0c21cba38",
+              "file": "migration-success.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "2) LLM Execution Log is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11469,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:17:13.462Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-144bb--Execution-Log-is-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-144bb--Execution-Log-is-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-144bb--Execution-Log-is-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-2a6915a13b7538b410ae",
+              "file": "migration-success.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "3) Modified files list is displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11294,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:17:25.613Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-31a7d-ied-files-list-is-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-31a7d-ied-files-list-is-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-31a7d-ied-files-list-is-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-626fb5fe4220da5aab39",
+              "file": "migration-success.spec.ts",
+              "line": 39,
+              "column": 3
+            },
+            {
+              "title": "4) Download PDF Report link exists",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11373,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:17:37.715Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-002b8-load-PDF-Report-link-exists-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-002b8-load-PDF-Report-link-exists-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-002b8-load-PDF-Report-link-exists-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-8dd8e9e214242708b2fb",
+              "file": "migration-success.spec.ts",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "5) View Migration Report button exists and navigates",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12048,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:17:49.849Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-b1fff-button-exists-and-navigates-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-b1fff-button-exists-and-navigates-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-b1fff-button-exists-and-navigates-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-a7dea5d4f26317373086",
+              "file": "migration-success.spec.ts",
+              "line": 52,
+              "column": 3
+            },
+            {
+              "title": "6) Migration history entry is created",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:18:02.616Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-96d8c-on-history-entry-is-created-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-96d8c-on-history-entry-is-created-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\migration-success-Migratio-96d8c-on-history-entry-is-created-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "975db0f139800f151d6f-291345aa6f3f88a01ee3",
+              "file": "migration-success.spec.ts",
+              "line": 56,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "negative-tests.spec.ts",
+      "file": "negative-tests.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Negative & Error Handling — Functional Tests",
+          "file": "negative-tests.spec.ts",
+          "line": 17,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Repository Analysis",
+              "file": "negative-tests.spec.ts",
+              "line": 19,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "1) Empty repository URL submission is blocked",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4160,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:15.154Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-44c27-y-URL-submission-is-blocked-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-44c27-y-URL-submission-is-blocked-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-44c27-y-URL-submission-is-blocked-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-0d2f9b4aa2b222f7e822",
+                  "file": "negative-tests.spec.ts",
+                  "line": 27,
+                  "column": 5
+                },
+                {
+                  "title": "2) Invalid URL format shows browser validation",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4122,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:19.611Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-cada0-at-shows-browser-validation-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-cada0-at-shows-browser-validation-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-cada0-at-shows-browser-validation-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-39906266878aed06d5ce",
+                  "file": "negative-tests.spec.ts",
+                  "line": 33,
+                  "column": 5
+                },
+                {
+                  "title": "3) Non-Java repository shows applicable warning",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4050,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:24.046Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-b067f-ry-shows-applicable-warning-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-b067f-ry-shows-applicable-warning-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-b067f-ry-shows-applicable-warning-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-961f371de16dadb62250",
+                  "file": "negative-tests.spec.ts",
+                  "line": 40,
+                  "column": 5
+                },
+                {
+                  "title": "4) Private repository error is handled",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4209,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:28.412Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-4a7d4-repository-error-is-handled-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-4a7d4-repository-error-is-handled-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-4a7d4-repository-error-is-handled-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-04aa6bf5cb8580d876b9",
+                  "file": "negative-tests.spec.ts",
+                  "line": 47,
+                  "column": 5
+                },
+                {
+                  "title": "5) Repository not found (404) error is handled",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4005,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:32.950Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-59665--found-404-error-is-handled-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-59665--found-404-error-is-handled-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-59665--found-404-error-is-handled-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-9f0d9a02f122146f0c51",
+                  "file": "negative-tests.spec.ts",
+                  "line": 55,
+                  "column": 5
+                },
+                {
+                  "title": "6) Backend server unavailable",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4022,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:37.249Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d3ccf--Backend-server-unavailable-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d3ccf--Backend-server-unavailable-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d3ccf--Backend-server-unavailable-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-2e902362b3860f7f741d",
+                  "file": "negative-tests.spec.ts",
+                  "line": 63,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Migration Center",
+              "file": "negative-tests.spec.ts",
+              "line": 71,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "8) Migration without prior analysis shows warning",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3782,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:41.576Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-0e06e-rior-analysis-shows-warning-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-0e06e-rior-analysis-shows-warning-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-0e06e-rior-analysis-shows-warning-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-981d1ce5aab119544388",
+                  "file": "negative-tests.spec.ts",
+                  "line": 74,
+                  "column": 5
+                },
+                {
+                  "title": "9) Migration API failure is handled",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7885,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:45.653Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-89c02-tion-API-failure-is-handled-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-89c02-tion-API-failure-is-handled-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-89c02-tion-API-failure-is-handled-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-12293b4089f0ce73ebed",
+                  "file": "negative-tests.spec.ts",
+                  "line": 82,
+                  "column": 5
+                },
+                {
+                  "title": "10) Build failure result is handled correctly",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8371,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:18:54.005Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-baba6-result-is-handled-correctly-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-baba6-result-is-handled-correctly-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-baba6-result-is-handled-correctly-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-1e6ae916d0f7c680ee9a",
+                  "file": "negative-tests.spec.ts",
+                  "line": 93,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "Reports",
+              "file": "negative-tests.spec.ts",
+              "line": 108,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "11) Empty migration report page shows appropriate message",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3607,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:19:02.876Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-e09ee-e-shows-appropriate-message-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-e09ee-e-shows-appropriate-message-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-e09ee-e-shows-appropriate-message-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-31f0edd1a57c0b9bea66",
+                  "file": "negative-tests.spec.ts",
+                  "line": 109,
+                  "column": 5
+                },
+                {
+                  "title": "12) Empty conversion report page shows appropriate message",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3587,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-07-02T07:19:06.736Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d2fdf-e-shows-appropriate-message-chromium\\test-finished-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d2fdf-e-shows-appropriate-message-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\negative-tests-Negative-Er-d2fdf-e-shows-appropriate-message-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "e30d4edbbc4e1db7d68a-c315c5df9199972575a3",
+                  "file": "negative-tests.spec.ts",
+                  "line": 117,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "repository-analysis.spec.ts",
+      "file": "repository-analysis.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Repository Analysis Flow — Functional Tests",
+          "file": "repository-analysis.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "a) Application Launch — Page loads with all core elements visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3823,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:10.599Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-49606-h-all-core-elements-visible-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-49606-h-all-core-elements-visible-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-49606-h-all-core-elements-visible-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-7b629576628a982b6dbf",
+              "file": "repository-analysis.spec.ts",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "a2) Application Launch — URL input has correct placeholder text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3771,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:14.712Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-db6ec-as-correct-placeholder-text-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-db6ec-as-correct-placeholder-text-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-db6ec-as-correct-placeholder-text-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-a090b1d5ff0a08a271f1",
+              "file": "repository-analysis.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "a3) Application Launch — View mode tabs are visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3574,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:18.782Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-69ad5--View-mode-tabs-are-visible-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-69ad5--View-mode-tabs-are-visible-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-69ad5--View-mode-tabs-are-visible-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-71a78c25b0d46b2e0098",
+              "file": "repository-analysis.spec.ts",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "b) Repository URL Input — Valid URL is accepted and displayed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3968,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:22.619Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-4f7b9-L-is-accepted-and-displayed-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-4f7b9-L-is-accepted-and-displayed-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-4f7b9-L-is-accepted-and-displayed-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-8711a6bb44027d1a2e24",
+              "file": "repository-analysis.spec.ts",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "b2) Repository URL Input — Multiple valid URLs can be entered sequentially",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4029,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:26.859Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-91aa4-can-be-entered-sequentially-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-91aa4-can-be-entered-sequentially-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-91aa4-can-be-entered-sequentially-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-129d0d2bc21fac636117",
+              "file": "repository-analysis.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "b3) Repository URL Input — Input field can be cleared",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3866,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:31.186Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-1d73c--Input-field-can-be-cleared-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-1d73c--Input-field-can-be-cleared-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-1d73c--Input-field-can-be-cleared-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-9445b4a72b32f143a7bd",
+              "file": "repository-analysis.spec.ts",
+              "line": 57,
+              "column": 3
+            },
+            {
+              "title": "b4) Repository URL Input — Empty submission is blocked by HTML5 validation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4168,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:35.322Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d496f-blocked-by-HTML5-validation-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d496f-blocked-by-HTML5-validation-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d496f-blocked-by-HTML5-validation-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-f00eb27b5a861fe25c0b",
+              "file": "repository-analysis.spec.ts",
+              "line": 64,
+              "column": 3
+            },
+            {
+              "title": "b5) Repository URL Input — Invalid URL triggers HTML5 validation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4078,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:39.783Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d41e8-L-triggers-HTML5-validation-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d41e8-L-triggers-HTML5-validation-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-d41e8-L-triggers-HTML5-validation-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-1d88b7e23c872d6b55e3",
+              "file": "repository-analysis.spec.ts",
+              "line": 70,
+              "column": 3
+            },
+            {
+              "title": "c) Analyze Button — Clicking triggers loading state",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:44.149Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-50898-king-triggers-loading-state-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-50898-king-triggers-loading-state-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-50898-king-triggers-loading-state-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-b3c656a786b020816d0e",
+              "file": "repository-analysis.spec.ts",
+              "line": 83,
+              "column": 3
+            },
+            {
+              "title": "c2) Analyze Button — Input is disabled during analysis",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4126,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:48.776Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-2c294-is-disabled-during-analysis-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-2c294-is-disabled-during-analysis-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-2c294-is-disabled-during-analysis-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-fe62cf63e6c0cd732cd7",
+              "file": "repository-analysis.spec.ts",
+              "line": 89,
+              "column": 3
+            },
+            {
+              "title": "c3) Analyze Button — Progress indicator appears during analysis",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4256,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:53.199Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-82bac-tor-appears-during-analysis-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-82bac-tor-appears-during-analysis-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-82bac-tor-appears-during-analysis-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-a798ad4458f3811a0728",
+              "file": "repository-analysis.spec.ts",
+              "line": 95,
+              "column": 3
+            },
+            {
+              "title": "d) Sidebar Navigation — All menu items are visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3844,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:19:57.811Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-41e4a--All-menu-items-are-visible-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-41e4a--All-menu-items-are-visible-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-41e4a--All-menu-items-are-visible-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-69766b6704122854e730",
+              "file": "repository-analysis.spec.ts",
+              "line": 105,
+              "column": 3
+            },
+            {
+              "title": "d2) Sidebar Navigation — Can navigate to Dashboard and back",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5320,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:01.946Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-0975f-igate-to-Dashboard-and-back-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-0975f-igate-to-Dashboard-and-back-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-0975f-igate-to-Dashboard-and-back-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-ad0c388dac27a09196ef",
+              "file": "repository-analysis.spec.ts",
+              "line": 112,
+              "column": 3
+            },
+            {
+              "title": "e) View Mode — Can switch between Overview and Graphical View",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4527,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:07.755Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-97e93-Overview-and-Graphical-View-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-97e93-Overview-and-Graphical-View-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\repository-analysis-Reposi-97e93-Overview-and-Graphical-View-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4dfaa12880bea3c43071-40f64e4774c5d1048739",
+              "file": "repository-analysis.spec.ts",
+              "line": 123,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "run-migrated-project.spec.ts",
+      "file": "run-migrated-project.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Run Migrated Project — Functional Tests",
+          "file": "run-migrated-project.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "1) Project Runner Dashboard is visible after build success",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11561,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:12.639Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-9a772-visible-after-build-success-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-9a772-visible-after-build-success-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-9a772-visible-after-build-success-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e804c3fa0f567152a958-46591761982e00fe6cc4",
+              "file": "run-migrated-project.spec.ts",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "2) Run Project button is clickable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11690,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:24.833Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-68f5e-Project-button-is-clickable-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-68f5e-Project-button-is-clickable-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-68f5e-Project-button-is-clickable-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e804c3fa0f567152a958-880407cf1207cf70a7a8",
+              "file": "run-migrated-project.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "3) Clicking Run Project triggers start",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12842,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:37.171Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-fe918--Run-Project-triggers-start-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-fe918--Run-Project-triggers-start-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-fe918--Run-Project-triggers-start-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e804c3fa0f567152a958-1fd15ca5812b47ced4cf",
+              "file": "run-migrated-project.spec.ts",
+              "line": 37,
+              "column": 3
+            },
+            {
+              "title": "4) Log Console is present",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11700,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:20:50.997Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-2a718-ts-4-Log-Console-is-present-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-2a718-ts-4-Log-Console-is-present-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-2a718-ts-4-Log-Console-is-present-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e804c3fa0f567152a958-2d8d94d39e36d0a3809d",
+              "file": "run-migrated-project.spec.ts",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "5) Live Application Preview pane is visible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11396,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-02T07:21:03.431Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-d7f83-ion-Preview-pane-is-visible-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-d7f83-ion-Preview-pane-is-visible-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\ST-Sivaranjini\\Downloads\\java_convertion 4\\frontend\\test-results\\run-migrated-project-Run-M-d7f83-ion-Preview-pane-is-visible-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e804c3fa0f567152a958-3bfd30dda0643a00b550",
+              "file": "run-migrated-project.spec.ts",
+              "line": 48,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-02T07:14:51.869Z",
+    "duration": 385269.755,
+    "expected": 59,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
