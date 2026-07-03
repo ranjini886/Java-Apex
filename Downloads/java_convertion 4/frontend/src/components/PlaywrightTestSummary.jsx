@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { CheckCircle, XCircle, AlertCircle, Clock, ExternalLink, RefreshCw, FlaskConical } from "lucide-react";
 
 /**
@@ -131,39 +131,40 @@ export default function PlaywrightTestSummary({ status, onRun, onViewReport, loa
         </span>
       </div>
 
-      {/* Stats grid */}
-      {!isNoTests && (
-        <div className="grid grid-cols-4 gap-2 mb-4">
-          <StatPill label="Total" value={totalTests} color="text-slate-700 dark:text-slate-300" bg="bg-slate-100 dark:bg-dark-800" />
-          <StatPill label="Passed" value={passedTests} color="text-emerald-700 dark:text-emerald-400" bg="bg-emerald-500/10" />
-          <StatPill label="Failed" value={failedTests} color="text-rose-700 dark:text-rose-400" bg="bg-rose-500/10" />
-          <StatPill label="Skipped" value={skippedTests} color="text-amber-700 dark:text-amber-400" bg="bg-amber-500/10" />
+      {/* Stats list exact match */}
+      <div className="flex flex-col gap-1 mb-4 text-sm">
+        <div><span className="font-semibold text-slate-500">Total Tests:</span> <span className="font-bold text-slate-700 dark:text-slate-300">{totalTests}</span></div>
+        <div><span className="font-semibold text-slate-500">Passed:</span> <span className="font-bold text-emerald-600 dark:text-emerald-400">{passedTests}</span></div>
+        <div><span className="font-semibold text-slate-500">Failed:</span> <span className="font-bold text-rose-600 dark:text-rose-400">{failedTests}</span></div>
+        <div><span className="font-semibold text-slate-500">Skipped:</span> <span className="font-bold text-amber-600 dark:text-amber-400">{skippedTests}</span></div>
+        <div><span className="font-semibold text-slate-500">Execution Time:</span> <span className="font-bold text-slate-700 dark:text-slate-300">{executionTime || "—"}</span></div>
+        <div>
+          <span className="font-semibold text-slate-500">Status:</span>{' '}
+          <span className={`font-bold ${statusConfig.text}`}>{statusConfig.label}</span>
         </div>
-      )}
+      </div>
 
-      {isNoTests && (
-        <p className="text-xs text-slate-400 mb-4">No test cases were discovered during the run.</p>
+      {statusConfig.label === 'Error' && status?.errorMessage && (
+        <div className="text-xs text-rose-500 mb-4 p-2 bg-rose-50 dark:bg-rose-900/20 rounded">
+          {status.errorMessage}
+        </div>
       )}
 
       {/* Footer */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-1.5 text-xs text-slate-400">
-          <Clock size={12} />
-          <span>{executionTime || "—"}</span>
-        </div>
+      <div className="flex items-center justify-end">
         <div className="flex gap-2">
           <button
             onClick={onRun}
             className="text-xs text-violet-500 hover:text-violet-400 font-semibold underline underline-offset-2"
           >
-            Re-run
+            Re-run Tests
           </button>
           {htmlReportUrl && (
             <button
               onClick={onViewReport}
               className="flex items-center gap-1 px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg shadow transition-all"
             >
-              <ExternalLink size={11} /> View HTML Report
+              <ExternalLink size={11} /> View Playwright HTML Report
             </button>
           )}
         </div>

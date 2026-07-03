@@ -1,0 +1,183 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: analysis-results.spec.ts >> Analysis Results — Functional Tests >> 1) Analysis completes with success banner
+- Location: tests\analysis-results.spec.ts:24:3
+
+# Error details
+
+```
+Tearing down "context" exceeded the test timeout of 60000ms.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - heading "Migrator" [level=1] [ref=e11]
+          - text: Migration Assistant
+      - navigation [ref=e12]:
+        - button "Dashboard" [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Dashboard
+        - button "Repository Analysis" [ref=e19] [cursor=pointer]:
+          - img [ref=e20]
+          - text: Repository Analysis
+          - img [ref=e24]
+        - button "Migration Center" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+          - text: Migration Center
+        - button "Repository Explorer" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+          - text: Repository Explorer
+        - button "Code Conversion" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Code Conversion
+        - button "Migration Report" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Migration Report
+        - button "Conversion Report" [ref=e42] [cursor=pointer]:
+          - img [ref=e43]
+          - text: Conversion Report
+        - button "API Keys" [ref=e46] [cursor=pointer]:
+          - img [ref=e47]
+          - text: API Keys
+      - button "Configure AI Layer" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Configure AI Layer
+    - generic [ref=e56]:
+      - banner [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]: Active Workspace
+          - generic [ref=e60]: /Users/mohammedharish/Project/java_convertion
+        - button [ref=e62] [cursor=pointer]:
+          - img [ref=e63]
+      - main [ref=e69]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - heading "GitHub Repository Analysis" [level=2] [ref=e73]:
+              - img [ref=e74]
+              - text: GitHub Repository Analysis
+            - paragraph [ref=e78]: Submit a public GitHub repository link to inspect compiler configs, scan library versions, and get migration advice.
+            - generic [ref=e79]:
+              - textbox "https://github.com/username/project-repo" [ref=e80]: https://github.com/spring-projects/spring-petclinic
+              - button "Run Audit" [ref=e81] [cursor=pointer]:
+                - img [ref=e82]
+                - text: Run Audit
+            - generic [ref=e84]:
+              - img [ref=e85]
+              - text: Repository analysis completed in 0.2s.
+          - generic [ref=e88]:
+            - button "Overview" [ref=e89] [cursor=pointer]
+            - button "Graphical View" [ref=e90] [cursor=pointer]
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - heading "Project Parameters" [level=3] [ref=e95]
+                - table [ref=e96]:
+                  - rowgroup [ref=e97]:
+                    - row "Language Java" [ref=e98]:
+                      - cell "Language" [ref=e99]
+                      - cell "Java" [ref=e100]
+                    - row "Java Version Java 8" [ref=e101]:
+                      - cell "Java Version" [ref=e102]
+                      - cell "Java 8" [ref=e103]
+                    - row "Build Tool / PM Maven" [ref=e104]:
+                      - cell "Build Tool / PM" [ref=e105]
+                      - cell "Maven" [ref=e106]
+                    - row "Framework Spring Boot 2.7.18" [ref=e107]:
+                      - cell "Framework" [ref=e108]
+                      - cell "Spring Boot 2.7.18" [ref=e109]
+                    - row "Database MySQL" [ref=e110]:
+                      - cell "Database" [ref=e111]
+                      - cell "MySQL" [ref=e112]
+                    - row "Packaging jar" [ref=e113]:
+                      - cell "Packaging" [ref=e114]
+                      - cell "jar" [ref=e115]
+                    - row "Multi-module No" [ref=e116]:
+                      - cell "Multi-module" [ref=e117]
+                      - cell "No" [ref=e118]
+                    - row "Frontend Thymeleaf" [ref=e119]:
+                      - cell "Frontend" [ref=e120]
+                      - cell "Thymeleaf" [ref=e121]
+                    - row "API Endpoints 12 detected" [ref=e122]:
+                      - cell "API Endpoints" [ref=e123]
+                      - cell "12 detected" [ref=e124]
+                    - row "Risk Level Medium" [ref=e125]:
+                      - cell "Risk Level" [ref=e126]
+                      - cell "Medium" [ref=e127]
+              - generic [ref=e128]:
+                - heading "Deprecated APIs Found" [level=3] [ref=e129]:
+                  - img [ref=e130]
+                  - text: Deprecated APIs Found
+                - list [ref=e132]:
+                  - listitem [ref=e133]: ⚠ javax.persistence → jakarta.persistence
+                  - listitem [ref=e134]: ⚠ javax.servlet → jakarta.servlet
+              - generic [ref=e135]:
+                - heading "Core Dependencies" [level=3] [ref=e136]
+                - generic [ref=e137]:
+                  - generic [ref=e138]: spring-boot-starter-web
+                  - generic [ref=e139]: spring-boot-starter-data-jpa
+                  - generic [ref=e140]: spring-boot-starter-thymeleaf
+                  - generic [ref=e141]: mysql-connector-java
+                  - generic [ref=e142]: spring-boot-starter-test
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - heading "AI Recommendation & Reasoning" [level=3] [ref=e146]:
+                  - img [ref=e147]
+                  - text: AI Recommendation & Reasoning
+                - generic [ref=e150]: Upgrade from Java 8 to Java 21 LTS for virtual threads and improved performance.
+              - generic [ref=e152]: This project uses Spring Boot 2.7.18 with Java 8. Upgrading to Java 21 will provide access to virtual threads, pattern matching, sealed classes, and records. The migration path involves updating the Java version, upgrading Spring Boot to 3.x, and migrating javax to jakarta namespace.
+              - button "Proceed to Migration Center" [ref=e154] [cursor=pointer]:
+                - text: Proceed to Migration Center
+                - img [ref=e155]
+    - button [ref=e157] [cursor=pointer]:
+      - img [ref=e159]
+    - generic [ref=e161]:
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - img [ref=e165]
+          - generic [ref=e168]:
+            - heading "AI Migration Chatbot" [level=3] [ref=e169]: AI Migration Chatbot
+            - generic [ref=e173]:
+              - img [ref=e174]
+              - text: RAG Knowledge Enabled
+        - generic [ref=e177]:
+          - button "Clear conversation" [ref=e178] [cursor=pointer]:
+            - img [ref=e179]
+          - button [ref=e182] [cursor=pointer]:
+            - img [ref=e183]
+      - generic [ref=e187]:
+        - img [ref=e189]
+        - generic [ref=e195]: Hello! I am your AI Migration Assistant. I can help with Java 17/21 upgrades, Spring Boot 3 configurations, OpenRewrite recipes, or code conversion questions. How can I assist you today?
+      - generic [ref=e196]:
+        - generic [ref=e197]: Suggested Questions
+        - generic [ref=e198]:
+          - button "What OpenRewrite recipes are supported?" [ref=e199] [cursor=pointer]:
+            - text: What OpenRewrite recipes are supported?
+            - img [ref=e200]
+          - button "How do I migrate to Java 21?" [ref=e203] [cursor=pointer]:
+            - text: How do I migrate to Java 21?
+            - img [ref=e204]
+          - button "How to fix Spring Boot 3 namespace errors?" [ref=e207] [cursor=pointer]:
+            - text: How to fix Spring Boot 3 namespace errors?
+            - img [ref=e208]
+          - button "Show Java-to-Python conversion details" [ref=e211] [cursor=pointer]:
+            - text: Show Java-to-Python conversion details
+            - img [ref=e212]
+      - generic [ref=e215]:
+        - textbox "Ask a migration question..." [ref=e216]
+        - button [disabled] [ref=e217]:
+          - img [ref=e218]
+  - generic [ref=e221]: "0"
+```

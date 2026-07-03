@@ -662,39 +662,6 @@ export default function RepositoryAnalysis({
                             }`}>{result.riskLevel || 'Low'}</span>
                           </td>
                         </tr>
-                        {/* Playwright Testing rows */}
-                        <tr className="border-t border-slate-100 dark:border-dark-800">
-                          <td className="py-3 font-semibold text-slate-400 flex items-center gap-1">
-                            <FlaskConical size={11} className="text-violet-500" /> Playwright Tests
-                          </td>
-                          <td className="py-3">
-                            {playwrightStatus === null ? (
-                              <span className="text-xs text-slate-400 italic">Detecting…</span>
-                            ) : playwrightStatus.playwrightAvailable ? (
-                              <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-violet-500/10 text-violet-600 dark:text-violet-400">
-                                Available
-                              </span>
-                            ) : (
-                              <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 dark:bg-dark-800 text-slate-500">
-                                Not Available
-                              </span>
-                            )}
-                          </td>
-                        </tr>
-                        {playwrightStatus?.playwrightAvailable && (
-                          <>
-                            <tr className="border-b border-slate-100 dark:border-dark-800">
-                              <td className="py-3 font-semibold text-slate-400">Test Files</td>
-                              <td className="py-3 font-bold text-violet-600 dark:text-violet-400">
-                                {playwrightStatus.testFilesCount} found
-                              </td>
-                            </tr>
-                            <tr>
-                              <td className="py-3 font-semibold text-slate-400">Framework</td>
-                              <td className="py-3 font-bold text-slate-800 dark:text-slate-200">Playwright</td>
-                            </tr>
-                          </>
-                        )}
                       </tbody>
                     </table>
                   </div>

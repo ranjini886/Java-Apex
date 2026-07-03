@@ -156,18 +156,18 @@ export const setDefaultApiKey = async (provider, keyId) => {
 
 // --- Playwright Testing Endpoints ---
 
-export const getPlaywrightStatus = async (repoName) => {
-  const response = await apiClient.get(`/playwright/${repoName}/status`);
+export const getPlaywrightStatus = async (migrationId) => {
+  const response = await apiClient.get(`/migration/${migrationId}/playwright/status`);
   return response.data;
 };
 
-export const runPlaywrightTests = async (repoName) => {
-  const response = await apiClient.post(`/playwright/${repoName}/run`);
+export const runPlaywrightTests = async (migrationId) => {
+  const response = await apiClient.post(`/migration/${migrationId}/playwright/run`);
   return response.data;
 };
 
-export const getPlaywrightReportUrl = (repoName) => {
-  return `${API_BASE_URL}/playwright/${repoName}/report/index.html`;
+export const getPlaywrightReportUrl = (migrationId) => {
+  return `${API_BASE_URL}/migration/${migrationId}/playwright/report`;
 };
 
 export default apiClient;

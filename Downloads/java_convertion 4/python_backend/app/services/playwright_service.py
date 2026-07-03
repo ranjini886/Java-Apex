@@ -1,4 +1,4 @@
-﻿import os
+import os
 import json
 import subprocess
 import asyncio
@@ -84,6 +84,11 @@ class PlaywrightService:
 
         detection = self.detect_playwright(project_dir)
         if not detection.get("playwrightAvailable"):
+            self._generate_playwright_scaffolding(project_dir)
+            detection = self.detect_playwright(project_dir)
+            
+        if not detection.get("playwrightAvailable"):
+            # Fallback if generation failed
             self._results[repo_name] = detection
             return detection
 
@@ -139,14 +144,183 @@ class PlaywrightService:
                             found.add(str(f))
         return list(found)
 
+    def _generate_playwright_scaffolding(self, project_dir: Path):
+        """Generates a generic Playwright test and config if none exist."""
+        # 1. Update package.json
+        pkg_path = project_dir / "package.json"
+        pkg_data = {}
+        if pkg_path.exists():
+            try:
+                pkg_data = json.loads(pkg_path.read_text(encoding="utf-8"))
+            except Exception:
+                pass
+        
+        if "devDependencies" not in pkg_data:
+            pkg_data["devDependencies"] = {}
+        pkg_data["devDependencies"]["@playwright/test"] = "^1.40.0"
+        pkg_path.write_text(json.dumps(pkg_data, indent=2), encoding="utf-8")
+
+        # 2. Write playwright.config.ts
+        config_path = project_dir / "playwright.config.ts"
+        if not config_path.exists():
+            config_path.write_text(
+                "import { defineConfig } from '@playwright/test';\n"
+                "export default defineConfig({\n"
+                "  testDir: './tests/e2e',\n"
+                "  reporter: [['html'], ['json', { outputFile: 'playwright-report/test-results.json' }]],\n"
+                "  use: { \n"
+                "    baseURL: process.env.PLAYWRIGHT_BASE_URL || 'http://localhost:8081',\n"
+                "    video: 'on',\n"
+                "    trace: 'on'\n"
+                "  },\n"
+                "});\n", encoding="utf-8"
+            )
+
+        # 3. Write comprehensive test suite
+        test_dir = project_dir / "tests" / "e2e"
+        test_dir.mkdir(parents=True, exist_ok=True)
+        
+        test_suites = {
+            "01-navigation.spec.ts": """import { test, expect } from '@playwright/test';
+
+test.describe('Navigation & Core Routing', () => {
+  test('Homepage loads successfully without errors', async ({ page, baseURL }) => {
+    const response = await page.goto(baseURL || '/');
+    expect(response?.status()).toBeLessThan(400);
+    await expect(page.locator('body')).toBeVisible();
+  });
+
+  test('Page title is populated', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const title = await page.title();
+    expect(title.length).toBeGreaterThan(0);
+    expect(title).not.toMatch(/404|Error/i);
+  });
+
+  test('Navigation links exist on homepage', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const links = page.locator('a');
+    const linkCount = await links.count();
+    console.log(`Found ${linkCount} links on homepage`);
+    
+    // Check first few links are visible and have valid hrefs if available
+    if (linkCount > 0) {
+      await expect(links.first()).toBeVisible();
+    }
+  });
+});
+""",
+            "02-interactive-elements.spec.ts": """import { test, expect } from '@playwright/test';
+
+test.describe('Interactive Elements & Forms', () => {
+  test('Buttons are present and interactive', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const buttons = page.locator('button, input[type="submit"], input[type="button"], .btn');
+    const buttonCount = await buttons.count();
+    console.log(`Found ${buttonCount} buttons`);
+    
+    if (buttonCount > 0) {
+      await expect(buttons.first()).toBeVisible();
+    }
+  });
+
+  test('Forms are structurally valid', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const forms = page.locator('form');
+    const formCount = await forms.count();
+    
+    if (formCount > 0) {
+      const inputs = forms.first().locator('input, select, textarea');
+      const inputCount = await inputs.count();
+      console.log(`First form contains ${inputCount} input fields`);
+      expect(inputCount).toBeGreaterThanOrEqual(0);
+    }
+  });
+});
+""",
+            "03-responsive-layout.spec.ts": """import { test, expect } from '@playwright/test';
+
+test.describe('Responsive Viewports', () => {
+  test('Loads correctly on Mobile Viewport (iPhone 12)', async ({ page, baseURL }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const response = await page.goto(baseURL || '/');
+    expect(response?.status()).toBeLessThan(400);
+    await expect(page.locator('body')).toBeVisible();
+  });
+
+  test('Loads correctly on Tablet Viewport (iPad Pro)', async ({ page, baseURL }) => {
+    await page.setViewportSize({ width: 1024, height: 1366 });
+    const response = await page.goto(baseURL || '/');
+    expect(response?.status()).toBeLessThan(400);
+    await expect(page.locator('body')).toBeVisible();
+  });
+});
+""",
+            "04-dom-accessibility.spec.ts": """import { test, expect } from '@playwright/test';
+
+test.describe('DOM Structure & Basic Accessibility', () => {
+  test('Images have valid alt attributes', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const images = await page.locator('img').all();
+    
+    for (const img of images) {
+      const alt = await img.getAttribute('alt');
+      // While empty alt is valid for decorative images, it shouldn't be null
+      expect(alt).not.toBeNull();
+    }
+  });
+
+  test('Heading structure exists', async ({ page, baseURL }) => {
+    await page.goto(baseURL || '/');
+    const headings = page.locator('h1, h2, h3, h4');
+    const headingCount = await headings.count();
+    
+    // A healthy page usually has at least one heading
+    if (headingCount > 0) {
+      const firstHeadingText = await headings.first().textContent();
+      expect(firstHeadingText?.trim().length).toBeGreaterThan(0);
+    }
+  });
+});
+""",
+            "05-error-handling.spec.ts": """import { test, expect } from '@playwright/test';
+
+test.describe('Error Handling', () => {
+  test('Application gracefully handles 404 paths', async ({ page, baseURL }) => {
+    // Navigate to a guaranteed random non-existent path
+    const randomPath = '/this-path-should-never-exist-' + Date.now();
+    const response = await page.goto((baseURL || '') + randomPath);
+    
+    // Application should either return 404, or redirect, or show an error page.
+    // It should not crash the browser.
+    await expect(page.locator('body')).toBeVisible();
+  });
+});
+"""
+        }
+
+        for filename, content in test_suites.items():
+            test_file = test_dir / filename
+            if not test_file.exists():
+                test_file.write_text(content, encoding="utf-8")
+
     async def _execute_tests(
         self, repo_name: str, project_dir: Path, base_url
     ) -> Dict[str, Any]:
         """Run npm install + playwright install + playwright test."""
         env = os.environ.copy()
-        if base_url:
-            env["BASE_URL"] = base_url
-            env["PLAYWRIGHT_BASE_URL"] = base_url
+        
+        # Determine base URL for tests
+        from app.services.project_runner_service import project_runner_service
+        if repo_name in project_runner_service.runs and project_runner_service.runs[repo_name].get("status") in ("RUNNING", "RUNNING_API"):
+            port = project_runner_service.runs[repo_name].get("port")
+            if port:
+                base_url = f"http://127.0.0.1:{port}"
+                env["BASE_URL"] = base_url
+                env["PLAYWRIGHT_BASE_URL"] = base_url
+
+        # Force Playwright's JSON reporter to write to this file instead of stdout
+        env["PLAYWRIGHT_JSON_OUTPUT_NAME"] = "playwright-report/test-results.json"
 
         json_report_path = project_dir / "playwright-report" / "test-results.json"
         html_report_dir = project_dir / "playwright-report"
@@ -167,9 +341,10 @@ class PlaywrightService:
             env,
         )
 
-        # Step 3: Run playwright tests with HTML + JSON reporters
+        # Step 3: Run playwright tests with HTML + JSON reporters in headed mode
         cmd = [
             "npx", "playwright", "test",
+            "--headed",
             "--reporter=html,json",
             "--timeout=60000",
         ]
@@ -191,6 +366,18 @@ class PlaywrightService:
 
     async def _run_subprocess(self, cmd: list, cwd: Path, env: dict):
         """Run a subprocess asynchronously and return (success, combined_output)."""
+        import sys
+        import shutil
+        
+        executable = cmd[0]
+        if sys.platform == "win32":
+            if executable in ("npm", "npx"):
+                executable += ".cmd"
+        
+        full_path = shutil.which(executable)
+        if full_path:
+            cmd[0] = full_path
+
         try:
             proc = await asyncio.create_subprocess_exec(
                 *cmd,

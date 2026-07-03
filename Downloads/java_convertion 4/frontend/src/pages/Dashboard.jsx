@@ -138,16 +138,16 @@ export default function Dashboard({ setActiveTab }) {
   const normalizedMigrations = migrations.map(m => {
     if (m.repoUrl && !m.repo) {
       const repoName = m.repoUrl.split('/').pop()?.replace('.git', '') || m.repoUrl;
-      const statusStr = m.success ? 'Success' : (m.buildStatus === 'Running' || m.buildStatus === 'PENDING' ? 'Running' : 'Failed');
+      const statusStr = (m.success || m.buildStatus === 'Success' || m.buildStatus === 'Build Success') ? 'Success' : (m.buildStatus === 'Running' || m.buildStatus === 'PENDING' ? 'Running' : 'Failed');
       return {
         repo: repoName,
         from: 'Java 8',
         to: `Java ${m.targetVersion || '17'}`,
         status: statusStr,
-        progress: m.success ? 100 : (statusStr === 'Running' ? 45 : 82),
-        duration: m.success ? '45s' : (statusStr === 'Running' ? '30s' : '1m 20s'),
+        progress: (statusStr === 'Success') ? 100 : (statusStr === 'Running' ? 45 : 82),
+        duration: (statusStr === 'Success') ? '45s' : (statusStr === 'Running' ? '30s' : '1m 20s'),
         started: m.timestamp || 'Today',
-        color: m.success ? T.success : (statusStr === 'Running' ? T.warning : T.danger),
+        color: (statusStr === 'Success') ? T.success : (statusStr === 'Running' ? T.warning : T.danger),
         initial: repoName[0]?.toUpperCase() || 'R'
       };
     }

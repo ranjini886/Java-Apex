@@ -1,0 +1,280 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: migrated-ui-validation.spec.ts >> UI Component Validation — Functional Tests >> 1) Dashboard loads with stats and charts
+- Location: tests\migrated-ui-validation.spec.ts:12:3
+
+# Error details
+
+```
+Tearing down "context" exceeded the test timeout of 60000ms.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e10]:
+          - heading "Migrator" [level=1] [ref=e11]
+          - text: Migration Assistant
+      - navigation [ref=e12]:
+        - button "Dashboard" [active] [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Dashboard
+          - img [ref=e19]
+        - button "Repository Analysis" [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+          - text: Repository Analysis
+        - button "Migration Center" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+          - text: Migration Center
+        - button "Repository Explorer" [ref=e32] [cursor=pointer]:
+          - img [ref=e33]
+          - text: Repository Explorer
+        - button "Code Conversion" [ref=e35] [cursor=pointer]:
+          - img [ref=e36]
+          - text: Code Conversion
+        - button "Migration Report" [ref=e38] [cursor=pointer]:
+          - img [ref=e39]
+          - text: Migration Report
+        - button "Conversion Report" [ref=e42] [cursor=pointer]:
+          - img [ref=e43]
+          - text: Conversion Report
+        - button "API Keys" [ref=e46] [cursor=pointer]:
+          - img [ref=e47]
+          - text: API Keys
+      - button "Configure AI Layer" [ref=e52] [cursor=pointer]:
+        - img [ref=e53]
+        - text: Configure AI Layer
+    - generic [ref=e56]:
+      - banner [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]: Active Workspace
+          - generic [ref=e60]: /Users/mohammedharish/Project/java_convertion
+        - button [ref=e62] [cursor=pointer]:
+          - img [ref=e63]
+      - main [ref=e69]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - generic [ref=e77]: Enterprise Migration Assistant
+                - heading "AI-Powered Java Migration" [level=1] [ref=e78]
+                - generic [ref=e79]:
+                  - button "Analyze Repository" [ref=e80] [cursor=pointer]:
+                    - text: Analyze Repository
+                    - img [ref=e81]
+                  - button "Convert Java Code" [ref=e83] [cursor=pointer]:
+                    - text: Convert Java Code
+                    - img [ref=e84]
+              - generic [ref=e88]:
+                - img "Java Hologram Logo" [ref=e95]
+                - img [ref=e98]
+                - img [ref=e102]
+                - img [ref=e105]
+                - img [ref=e110]
+            - generic [ref=e114]:
+              - generic [ref=e116]:
+                - img [ref=e118]
+                - generic [ref=e121]:
+                  - paragraph [ref=e122]: Migration Applied
+                  - paragraph [ref=e123]: "0"
+              - generic [ref=e125]:
+                - img [ref=e127]
+                - generic [ref=e131]:
+                  - paragraph [ref=e132]: Migration Failed
+                  - paragraph [ref=e133]: "0"
+              - generic [ref=e135]:
+                - img [ref=e137]
+                - generic [ref=e140]:
+                  - paragraph [ref=e141]: Migration In Progress
+                  - paragraph [ref=e142]: "0"
+              - generic [ref=e144]:
+                - img [ref=e146]:
+                  - generic [ref=e149]: 0%
+                - generic [ref=e150]: Success Rate
+            - generic [ref=e151]:
+              - generic [ref=e152]:
+                - heading "Recent Migrations" [level=3] [ref=e153]:
+                  - img [ref=e154]
+                  - text: Recent Migrations
+                - button "View All" [ref=e158] [cursor=pointer]:
+                  - text: View All
+                  - img [ref=e159]
+              - table [ref=e162]:
+                - rowgroup [ref=e163]:
+                  - row "Repository Version Upgrade Status Progress Duration Started At" [ref=e164]:
+                    - columnheader "Repository" [ref=e165]
+                    - columnheader "Version Upgrade" [ref=e166]
+                    - columnheader "Status" [ref=e167]
+                    - columnheader "Progress" [ref=e168]
+                    - columnheader "Duration" [ref=e169]
+                    - columnheader "Started At" [ref=e170]
+                    - columnheader [ref=e171]
+                - rowgroup [ref=e172]:
+                  - row "No migrations recorded yet. Run a migration to see history here." [ref=e173]:
+                    - cell "No migrations recorded yet. Run a migration to see history here." [ref=e174]
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - heading "Migration Overview" [level=4] [ref=e177]
+                - generic [ref=e178]:
+                  - generic [ref=e179]: Applied
+                  - generic [ref=e181]: Failed
+                  - generic [ref=e183]: In Progress
+                - application [ref=e187]:
+                  - generic [ref=e199]:
+                    - generic [ref=e202]: No Data
+                    - generic [ref=e203]:
+                      - generic [ref=e205]: "0"
+                      - generic [ref=e207]: "1"
+                      - generic [ref=e209]: "2"
+                      - generic [ref=e211]: "3"
+                      - generic [ref=e213]: "4"
+              - generic [ref=e214]:
+                - heading "Migration Distribution" [level=4] [ref=e215]
+                - generic [ref=e216]:
+                  - application [ref=e219]
+                  - generic [ref=e220]:
+                    - paragraph [ref=e221]: "0"
+                    - paragraph [ref=e222]: Total
+                - generic [ref=e223]:
+                  - generic [ref=e224]:
+                    - generic [ref=e226]: Applied
+                    - generic [ref=e227]: 0%
+                  - generic [ref=e228]:
+                    - generic [ref=e230]: In Progress
+                    - generic [ref=e231]: 0%
+                  - generic [ref=e232]:
+                    - generic [ref=e234]: Failed
+                    - generic [ref=e235]: 0%
+              - generic [ref=e236]:
+                - heading "Language Distribution" [level=4] [ref=e237]
+                - generic [ref=e238]:
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: Java
+                    - generic [ref=e242]: 0%
+                  - generic [ref=e245]:
+                    - generic [ref=e246]: Python
+                    - generic [ref=e247]: 0%
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: Others
+                    - generic [ref=e252]: 0%
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - heading "Quick Actions" [level=3] [ref=e257]
+              - generic [ref=e258]:
+                - button "Start Repository Scan Analyze your repository" [ref=e259] [cursor=pointer]:
+                  - img [ref=e261]
+                  - generic [ref=e264]:
+                    - paragraph [ref=e265]: Start Repository Scan
+                    - paragraph [ref=e266]: Analyze your repository
+                  - img [ref=e267]
+                - button "Execute Migration Run full migration pipeline" [ref=e269] [cursor=pointer]:
+                  - img [ref=e271]
+                  - generic [ref=e273]:
+                    - paragraph [ref=e274]: Execute Migration
+                    - paragraph [ref=e275]: Run full migration pipeline
+                  - img [ref=e276]
+                - button "Run Code Transformation Convert & modernize code" [ref=e278] [cursor=pointer]:
+                  - img [ref=e280]
+                  - generic [ref=e284]:
+                    - paragraph [ref=e285]: Run Code Transformation
+                    - paragraph [ref=e286]: Convert & modernize code
+                  - img [ref=e287]
+                - button "Generate Report Download detailed report" [ref=e289] [cursor=pointer]:
+                  - img [ref=e291]
+                  - generic [ref=e294]:
+                    - paragraph [ref=e295]: Generate Report
+                    - paragraph [ref=e296]: Download detailed report
+                  - img [ref=e297]
+                - button "AI Dependency Analysis Smart dependency insights" [ref=e299] [cursor=pointer]:
+                  - img [ref=e301]
+                  - generic [ref=e305]:
+                    - paragraph [ref=e306]: AI Dependency Analysis
+                    - paragraph [ref=e307]: Smart dependency insights
+                  - img [ref=e308]
+            - generic [ref=e310]:
+              - heading "Recent Activity" [level=3] [ref=e312]
+              - generic [ref=e313]:
+                - generic [ref=e316]:
+                  - paragraph [ref=e317]: RAG Model Initialized
+                  - paragraph [ref=e318]: Just now
+                - generic [ref=e321]:
+                  - paragraph [ref=e322]: Converted PaymentService
+                  - paragraph [ref=e323]: 1 hr ago
+                - generic [ref=e326]:
+                  - paragraph [ref=e327]: Dependency Graph Built
+                  - paragraph [ref=e328]: 2 hrs ago
+                - generic [ref=e331]:
+                  - paragraph [ref=e332]: Repository Scanned
+                  - paragraph [ref=e333]: 5 hrs ago
+            - generic [ref=e334]:
+              - heading "System Status" [level=3] [ref=e336]
+              - generic [ref=e337]:
+                - generic [ref=e338]:
+                  - generic [ref=e341]: AI Engine
+                  - generic [ref=e342]: Healthy
+                - generic [ref=e343]:
+                  - generic [ref=e346]: RAG Engine
+                  - generic [ref=e347]: Loading
+                - generic [ref=e348]:
+                  - generic [ref=e351]: Migration API
+                  - generic [ref=e352]: Healthy
+                - generic [ref=e353]:
+                  - generic [ref=e356]: Conversion API
+                  - generic [ref=e357]: Healthy
+                - generic [ref=e358]:
+                  - generic [ref=e361]: Database
+                  - generic [ref=e362]: Healthy
+                - generic [ref=e363]:
+                  - generic [ref=e366]: Redis Cache
+                  - generic [ref=e367]: Healthy
+    - button [ref=e368] [cursor=pointer]:
+      - img [ref=e370]
+    - generic [ref=e372]:
+      - generic [ref=e373]:
+        - generic [ref=e374]:
+          - img [ref=e376]
+          - generic [ref=e379]:
+            - heading "AI Migration Chatbot" [level=3] [ref=e380]: AI Migration Chatbot
+            - generic [ref=e384]:
+              - img [ref=e385]
+              - text: RAG Knowledge Enabled
+        - generic [ref=e388]:
+          - button "Clear conversation" [ref=e389] [cursor=pointer]:
+            - img [ref=e390]
+          - button [ref=e393] [cursor=pointer]:
+            - img [ref=e394]
+      - generic [ref=e398]:
+        - img [ref=e400]
+        - generic [ref=e406]: Hello! I am your AI Migration Assistant. I can help with Java 17/21 upgrades, Spring Boot 3 configurations, OpenRewrite recipes, or code conversion questions. How can I assist you today?
+      - generic [ref=e407]:
+        - generic [ref=e408]: Suggested Questions
+        - generic [ref=e409]:
+          - button "What OpenRewrite recipes are supported?" [ref=e410] [cursor=pointer]:
+            - text: What OpenRewrite recipes are supported?
+            - img [ref=e411]
+          - button "How do I migrate to Java 21?" [ref=e414] [cursor=pointer]:
+            - text: How do I migrate to Java 21?
+            - img [ref=e415]
+          - button "How to fix Spring Boot 3 namespace errors?" [ref=e418] [cursor=pointer]:
+            - text: How to fix Spring Boot 3 namespace errors?
+            - img [ref=e419]
+          - button "Show Java-to-Python conversion details" [ref=e422] [cursor=pointer]:
+            - text: Show Java-to-Python conversion details
+            - img [ref=e423]
+      - generic [ref=e426]:
+        - textbox "Ask a migration question..." [ref=e427]
+        - button [disabled] [ref=e428]:
+          - img [ref=e429]
+  - generic [ref=e432]: "0"
+```

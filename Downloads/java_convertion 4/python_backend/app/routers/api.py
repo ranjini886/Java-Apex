@@ -26,6 +26,7 @@ from app.services.report_service import report_service
 from app.services.execution_service import execution_service
 from app.ai.ai_factory import AIFactory
 import asyncio
+import subprocess
 
 router = APIRouter()
 PREVIEW_PROXY_PREFIX = "/api/run/preview"
@@ -137,6 +138,37 @@ async def migrate_status(task_id: str):
         return {"status": "FAILURE", "error": str(task_result.info)}
     else:
         return {"status": task_result.state}
+
+@router.post("/system/run-ui-tests/{repo_name}")
+async def system_run_ui_tests(repo_name: str):
+    project_dir = app_config.workspace_directory / repo_name
+    if not project_dir.exists():
+        return JSONResponse(status_code=404, content={"message": "Project directory not found"})
+    
+    try:
+        import os
+        from app.services.project_runner_service import project_runner_service
+        env = os.environ.copy()
+        
+        # Inject the correct base URL if the project is running
+        if repo_name in project_runner_service.runs and project_runner_service.runs[repo_name].get("status") in ("RUNNING", "RUNNING_API"):
+            port = project_runner_service.runs[repo_name].get("port")
+            if port:
+                base_url = f"http://127.0.0.1:{port}"
+                env["BASE_URL"] = base_url
+                env["PLAYWRIGHT_BASE_URL"] = base_url
+
+        # Run playwright tests in headed mode in a new visible console window.
+        # Use cmd /k so the window stays open to show errors (e.g. if the app is not running).
+        subprocess.Popen(
+            ["cmd.exe", "/k", "npm install --prefer-offline && npx playwright test --headed"],
+            cwd=str(project_dir),
+            env=env,
+            creationflags=subprocess.CREATE_NEW_CONSOLE
+        )
+        return {"status": "success", "message": "UI tests triggered in headed mode"}
+    except Exception as e:
+        return JSONResponse(status_code=500, content={"message": str(e)})
 
 @router.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
@@ -547,10 +579,8 @@ async def playwright_run(repo_name: str, background_tasks: BackgroundTasks):
             content={"error": f"Project '{repo_name}' not found in workspace."}
         )
 
-    # Detect first — fail fast if no Playwright setup
+    # Instead of failing fast, we check detection. If it's false, we know run_playwright_tests will auto-generate it.
     detection = playwright_service.detect_playwright(project_dir)
-    if not detection.get("playwrightAvailable"):
-        return JSONResponse(content=detection)
 
     # Mark as RUNNING immediately so UI can show spinner
     playwright_service._results[repo_name] = {**detection, "status": "RUNNING"}
@@ -589,6 +619,35 @@ async def playwright_report(repo_name: str, file_path: str):
     return FileResponse(str(full_path))
 
 
+# ── New Playwright Endpoints matching exact user request ────────────────
+@router.get("/migration/{id}/playwright/status")
+async def get_migration_playwright_status(id: str):
+    # Map id to repo_name (which is consistent with how we execute)
+    return await playwright_status(repo_name=id)
+
+@router.post("/migration/{id}/playwright/run")
+async def run_migration_playwright(id: str, background_tasks: BackgroundTasks):
+    return await playwright_run(repo_name=id, background_tasks=background_tasks)
+
+@router.get("/migration/{id}/playwright/results")
+async def get_migration_playwright_results(id: str):
+    # Can return the cached status which contains the results
+    return await playwright_status(repo_name=id)
+
+@router.get("/migration/{id}/playwright/report")
+async def get_migration_playwright_report(id: str):
+    # Simply redirect to the index.html of the report, or return it directly.
+    from fastapi.responses import RedirectResponse
+    # Redirecting to existing route so resources load properly
+    return RedirectResponse(url=f"/api/playwright/{id}/report/index.html")
+
+@router.get("/migration/{id}/playwright/testcases")
+async def get_migration_playwright_testcases(id: str):
+    # Optional endpoint: extract testcases from results if needed, or just return status
+    res = playwright_service.get_status(id, app_config.workspace_directory / id)
+    return JSONResponse(content={"testcases": [], "total": res.get("totalTests", 0)})
+
+
 @router.websocket("/ws/run/logs/{repo_name}")
 async def run_project_logs_ws(websocket: WebSocket, repo_name: str):
     await websocket.accept()
@@ -619,3 +678,55 @@ async def run_project_logs_ws(websocket: WebSocket, repo_name: str):
             await websocket.close()
         except Exception:
             pass
+
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
+import mimetypes
+
+@router.get("/migration/{repo_name}/playwright/report")
+async def get_playwright_report_index(repo_name: str):
+    return RedirectResponse(url=f"/api/migration/{repo_name}/playwright/report/index.html")
+
+@router.get("/migration/{repo_name}/playwright/report/{file_path:path}")
+async def get_playwright_report_file(repo_name: str, file_path: str):
+    from app.services.playwright_service import playwright_service
+    from app.config import app_config
+    project_dir = app_config.project_root.parent / "migrations" / repo_name
+    if not project_dir.exists():
+        project_dir = app_config.project_root / "migrations" / repo_name
+    
+    report_dir = playwright_service.get_report_dir(repo_name, project_dir)
+    if not report_dir or not report_dir.exists():
+        return HTMLResponse("<h1>Report not found. Please run the Playwright tests first.</h1>")
+    
+    if not file_path:
+        file_path = "index.html"
+        
+    full_path = report_dir / file_path
+    if full_path.exists() and full_path.is_file():
+        mt, _ = mimetypes.guess_type(str(full_path))
+        if not mt:
+            mt = "application/octet-stream"
+        return FileResponse(full_path, media_type=mt)
+    return HTMLResponse(f"<h1>File not found: {file_path}</h1>", status_code=404)
+
+
+@router.post("/system/run-ui-tests")
+async def run_ui_tests(background_tasks: BackgroundTasks):
+    def _run_tests():
+        import subprocess
+        # Path to frontend root
+        frontend_dir = app_config.project_root.parent / "frontend"
+        if not frontend_dir.exists():
+            frontend_dir = app_config.project_root / "frontend"
+        if not frontend_dir.exists():
+            frontend_dir = Path(r"c:\Users\ST-Sivaranjini\Downloads\java_convertion 4\frontend")
+            
+        subprocess.Popen(
+            "npx playwright test --headed",
+            cwd=str(frontend_dir),
+            shell=True
+        )
+    
+    background_tasks.add_task(_run_tests)
+    return {"status": "started", "message": "UI tests triggered in headed mode."}
+

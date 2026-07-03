@@ -67,23 +67,6 @@ class ProjectRunnerService:
 
     def detect_project_type(self, run_dir: Path) -> str:
         """Detect the framework and language setup of the project."""
-        package_json = run_dir / "package.json"
-        if package_json.exists():
-            try:
-                import json
-                data = json.loads(package_json.read_text(encoding='utf-8', errors='ignore'))
-                deps = data.get("dependencies", {})
-                dev_deps = data.get("devDependencies", {})
-                scripts = data.get("scripts", {})
-                
-                if "vite" in dev_deps or "vite" in deps or any("vite" in s for s in scripts.values()):
-                    return "React / Vite"
-                if any("@angular" in k for k in deps.keys()) or "ng" in scripts:
-                    return "Angular"
-                return "Node.js frontend"
-            except Exception:
-                return "Node.js frontend"
-
         pom_xml = run_dir / "pom.xml"
         if pom_xml.exists():
             try:
@@ -109,6 +92,24 @@ class ProjectRunnerService:
                 return "Spring Boot / Gradle"
             except Exception:
                 return "Spring Boot / Gradle"
+
+        package_json = run_dir / "package.json"
+        if package_json.exists():
+            try:
+                import json
+                data = json.loads(package_json.read_text(encoding='utf-8', errors='ignore'))
+                deps = data.get("dependencies", {})
+                dev_deps = data.get("devDependencies", {})
+                scripts = data.get("scripts", {})
+                
+                if "vite" in dev_deps or "vite" in deps or any("vite" in s for s in scripts.values()):
+                    return "React / Vite"
+                if any("@angular" in k for k in deps.keys()) or "ng" in scripts:
+                    return "Angular"
+                return "Node.js frontend"
+            except Exception:
+                return "Node.js frontend"
+
 
         if (run_dir / "requirements.txt").exists() or (run_dir / "pyproject.toml").exists():
             return "Python"

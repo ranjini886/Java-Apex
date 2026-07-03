@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { 
   LayoutDashboard, GitBranch, RefreshCw, Terminal, FileText, 
-  Settings, Sun, Moon, Sparkles, ChevronRight, Cpu, LogOut, Menu, X, Folder, Key
+  Settings, Sun, Moon, Sparkles, ChevronRight, Cpu, LogOut, Menu, X, Folder, Key, FlaskConical
 } from 'lucide-react';
 
 // Import Pages
@@ -191,6 +191,7 @@ export default function App() {
     localStorage.setItem('assistant_settings', JSON.stringify({ provider, apiKey, modelName }));
     setSettingsOpen(false);
   };
+
 
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard', icon: <LayoutDashboard size={18} /> },
