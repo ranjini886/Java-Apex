@@ -57,6 +57,15 @@ class PlaywrightService:
         if not available:
             return self._not_available("No Playwright configuration or test files found.")
 
+        json_report_path = project_dir / "playwright-report" / "test-results.json"
+        html_dir = project_dir / "playwright-report"
+        
+        if json_report_path.exists():
+            try:
+                return self._parse_json_results(json_report_path, html_dir, project_dir.name)
+            except Exception:
+                pass
+
         return {
             "playwrightAvailable": True,
             "testFilesCount": len(test_files),
@@ -104,13 +113,16 @@ class PlaywrightService:
         return result
 
     def get_status(self, repo_name: str, project_dir=None) -> Dict[str, Any]:
-        """Return the cached status for repo_name, or detect fresh if not cached."""
-        if repo_name in self._results:
+        """Return the latest status for repo_name by checking the disk."""
+        # Keep RUNNING state if background task is active
+        if repo_name in self._results and self._results[repo_name].get("status") == "RUNNING":
             return self._results[repo_name]
+            
         if project_dir and Path(project_dir).exists():
             status = self.detect_playwright(Path(project_dir))
             self._results[repo_name] = status
             return status
+            
         return self._not_available("No results available. Run tests first.")
 
     def get_report_dir(self, repo_name: str, project_dir: Path):
@@ -344,7 +356,6 @@ test.describe('Error Handling', () => {
         # Step 3: Run playwright tests with HTML + JSON reporters in headed mode
         cmd = [
             "npx", "playwright", "test",
-            "--headed",
             "--reporter=html,json",
             "--timeout=60000",
         ]
